@@ -1,0 +1,109 @@
+body{
+    padding: 0;
+    margin: 0;
+}
+ 
+.container{
+    display: grid;
+    grid-template-columns: repeat(3, 150px) ;
+    grid-template-rows:repeat(3, 150px) ;
+    gap: 10px;
+    padding: 40px;
+    font-size: 90px;
+    margin: 0 auto;
+    
+    color: #fff;
+    
+     }
+ .grid-box{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    
+  
+    
+
+    
+
+
+
+
+ }
+
+  
+   
+
+
+
+.box1{
+    grid-column: 1;
+    background-color: #667eea ;
+    
+  
+    
+}
+.box2{
+    grid-column:2;
+    background-color:  #f093fb;
+    
+
+}
+.box3{
+    grid-column: 3;
+    background-color: #4facfe ;
+
+}
+.box4{
+    grid-column: 1;
+    grid-row: 2;
+    background-color: #43e97b;
+
+}
+.box5{
+    grid-column: 2;
+    grid-row: 2;
+    background-color:#fa709a;
+
+}
+.box6{
+    grid-column: 3;
+    grid-row: 2;
+    background-color: #30cfd0;
+
+}
+.box7{
+    grid-column: 1; 
+    grid-row: 3;
+    background-color: #a18cd1 ;
+
+}
+.box8{
+    grid-column: 2;
+    grid-row: 3;
+    background-color: black;
+
+}
+.box9{
+    grid-column: 3;
+    grid-row: 3;
+    background-color:  #ffecd2;
+
+}
+@media (max-width: 768px) {
+  .grid2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .grid2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+
+
+
+   
+     

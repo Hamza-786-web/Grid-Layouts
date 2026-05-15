@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>layout 2</title>
+    <style>
+     body{
+        margin: 0;
+        padding: 0;
+     }
+     .container{
+        display: grid;
+        grid-template-columns: repeat(3, 150px);
+        grid-template-rows: repeat(3, 150px);
+        gap: 10px;
+        color: white;
+        padding: 10%;
+        font-size: 90px;
+    
+
+    }
+    .grid-box{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+     
+     .box1{
+    grid-column: 1/span 3;
+    grid-row: 1/span 2;
+    background-color: lab(56.58% 68.25 66.33);
+    
+    }
+   .box2{
+    grid-column:1;
+    grid-row: 3;
+    background-color: hwb(19 43% 5%);
+
+    
+   }
+   @media (max-width: 768px) {
+  .grid2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .grid2 {
+    grid-template-columns: 1fr;
+  }
+}
+ 
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class=" grid-box box1">1</div>
+        <div class=" grid-box box2">2</div>
+       
+     </div>
+    
+</body>
+</html>
